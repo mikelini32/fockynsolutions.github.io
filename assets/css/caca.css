@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background: radial-gradient(circle at top, #2a1a5e, #120a2e);
+    color:white;
+    font-family: Arial, sans-serif;
+}
+
+h1{
+    text-align:center;
+    margin:20px;
+}
+
+table{
+    width:100%;
+    max-width:1000px;
+    margin:20px auto;
+    border-collapse: collapse;
+    background:#1a0f3c;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+th, td{
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#7b4fff;
+}
+
+tr:nth-child(even){
+    background:rgba(255,255,255,0.03);
+}
+
+button{
+    background:#7b4fff;
+    border:none;
+    padding:8px 12px;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.delete-btn{
+    background:#ff4f6d;
+}
+
+.activo{
+    background:#00c896;
+    padding:6px 10px;
+    border-radius:6px;
+}
+
+.inactivo{
+    background:#ff4f6d;
+    padding:6px 10px;
+    border-radius:6px;
+}
+
+
+.card{
+    width:300px;
+    margin:30px auto;
+    border-radius:18px;
+    background: linear-gradient(145deg, #1a0f3c, #24125a);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+}
+
+.card-link{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    color:white;
+    text-decoration:none;
+}
+
+@media (max-width: 768px){
+
+    h1{
+        font-size:20px;
+    }
+
+    table{
+        width:95%;
+        display:block;
+        overflow-x:auto;
+    }
+
+    th, td{
+        padding:8px;
+        font-size:12px;
+    }
+
+    button{
+        padding:6px 8px;
+        font-size:12px;
+    }
+
+    .card{
+        width:90%;
+    }
+}
+
+@media (max-width: 480px){
+
+    th{
+        display:none;
+    }
+
+    tr{
+        display:block;
+        margin-bottom:15px;
+    }
+
+    td{
+        display:block;
+        text-align:right;
+        padding-left:50%;
+        position:relative;
+    }
+
+    td::before{
+        position:absolute;
+        left:10px;
+        top:10px;
+        font-weight:bold;
+    }
+
+    td:nth-child(1)::before{ content:"ID"; }
+    td:nth-child(2)::before{ content:"Nombre"; }
+    td:nth-child(3)::before{ content:"Estado"; }
+    td:nth-child(4)::before{ content:"Acción"; }
+}
